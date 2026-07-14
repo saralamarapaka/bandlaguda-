@@ -1,1 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>HYDERABAD DISTRICT - BANDLAGUDA MANDAL</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#eef3f8;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#0b5394;
+padding:15px 25px;
+color:#fff;
+box-shadow:0 2px 8px rgba(0,0,0,.25);
+}
+
+.logo{
+width:70px;
+height:70px;
+object-fit:contain;
+}
+
+.title{
+text-align:center;
+flex:1;
+}
+
+.title h1{
+font-size:30px;
+margin-bottom:5px;
+}
+
+.title h2{
+font-size:18px;
+font-weight:normal;
+}
+
+.search-box{
+width:95%;
+max-width:800px;
+margin:20px auto;
+}
+
+.search-box input{
+width:100%;
+padding:14px;
+font-size:17px;
+border:1px solid #ccc;
+border-radius:10px;
+outline:none;
+}
+
+.search-box input:focus{
+border-color:#0b5394;
+}
+
+.container{
+width:95%;
+max-width:1100px;
+margin:auto;
+padding-bottom:40px;
+}
+
+.place{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#fff;
+padding:15px;
+margin-bottom:15px;
+border-radius:10px;
+box-shadow:0 2px 6px rgba(0,0,0,.15);
+transition:.3s;
+}
+
+.place:hover{
+transform:translateY(-3px);
+}
+
+.left{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.icon{
+width:55px;
+height:55px;
+display:flex;
+justify-content:center;
+align-items:center;
+border-radius:50%;
+background:#dbeeff;
+font-size:28px;
+}
+
+.info h3{
+color:#0b5394;
+margin-bottom:5px;
+}
+
+.info p{
+color:#666;
+}
+
+.open-btn{
+background:#0b5394;
+color:#fff;
+padding:10px 18px;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.open-btn:hover{
+background:#1565c0;
+}
+
+footer{
+background:#0b5394;
+color:#fff;
+text-align:center;
+padding:15px;
+margin-top:30px;
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+gap:12px;
+}
+
+.logo{
+width:60px;
+height:60px;
+}
+
+.place{
+flex-direction:column;
+align-items:flex-start;
+gap:15px;
+}
+
+.open-btn{
+width:100%;
+text-align:center;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<img src="ou-logo.png" alt="OU Logo" class="logo">
+
+<div class="title">
+<h1>HYDERABAD DISTRICT</h1>
+<h2>BANDLAGUDA MANDAL</h2>
+</div>
+
+<img src="otbi-logo.png" alt="OTBI Logo" class="logo">
+
+</header>
+
+<div class="search-box">
+<input
+type="text"
+id="search"
+placeholder="Search Place..."
+onkeyup="searchPlaces()">
+</div>
+
+<div class="container" id="places">
+
+<!-- 1 -->
+
+<div class="place">
+<div class="left">
+<div class="icon">🏛️</div>
+
+<div class="info">
+<h3>Bandlaguda Jagir Municipal Office</h3>
+<p>Government Office</p>
+</div>
+
+</div>
+
+<a class="open-btn"
+href="https://www.google.com/maps?q=17.35892,78.38597"
+target="_blank">
+Open Map
+</a>
+
+</div>
+
+<!-- 2 -->
+
+<div class="place">
+<div class="left">
+<div class="icon">👮</div>
+
+<div class="info">
+<h3>Bandlaguda Police Station</h3>
+<p>Police Station</p>
+</div>
+
+</div>
+
+<a class="open-btn"
+href="https://www.google.com/maps?q=17.32585,78.48031"
+target="_blank">
+Open Map
+</a>
+
+</div>
+
+<!-- 3 -->
+
+<div class="place">
+<div class="left">
+<div class="icon">🚌</div>
+
+<div class="info">
+<h3>Bandlaguda Bus Stop</h3>
+<p>Bus Stop</p>
+</div>
+
+</div>
+
+<a class="open-btn"
+href="https://www.google.com/maps?q=17.35265,78.39023"
+target="_blank">
+Open Map
+</a>
+
+</div>
+
+<!-- 4 -->
+
+<div class="place">
+<div class="left">
+<div class="icon">🏥</div>
+
+<div class="info">
+<h3>Owaisi Hospital</h3>
+<p>Hospital</p>
+</div>
+
+</div>
+
+<a class="open-btn"
+href="https://www.google.com/maps?q=17.34140,78.50753"
+target="_blank">
+Open Map
+</a>
+
+</div>
+
+<!-- 5 -->
+
+<div class="place">
+<div class="left">
+<div class="icon">🛣️</div>
+
+<div class="info">
+<h3>Bandlaguda Main Road</h3>
+<p>Road</p>
+</div>
+
+</div>
+
+<a class="open-btn"
+href="https://www.google.com/maps?q=17.31439,78.46869"
+target="_blank">
+Open Map
+</a>
+
+</div>
+
+<!-- 6 -->
+
+<div class="place">
+<div class="left">
+<div class="icon">📍</div>
+
+<div class="info">
+<h3>Shaheen Nagar</h3>
+<p>Area</p>
+</div>
+
+</div>
+
+<a class="open-btn"
+href="https://www.google.com/maps?q=17.29562,78.47987"
+target="_blank">
+Open Map
+</a>
+
+</div>
+
+<!-- 7 -->
+
+<div class="place">
+<div class="left">
+<div class="icon">🚦</div>
+
+<div class="info">
+<h3>Chandrayangutta Junction</h3>
+<p>Junction</p>
+</div>
+
+</div>
+
+<a class="open-btn"
+href="https://www.google.com/maps?q=17.32720,78.47783"
+target="_blank">
+Open Map
+</a>
+
+</div>
+
+<!-- 8 -->
+
+<div class="place">
+<div class="left">
+<div class="icon">🚦</div>
+
+<div class="info">
+<h3>Balapur Road Junction</h3>
+<p>Junction</p>
+</div>
+
+</div>
+
+<a class="open-btn"
+href="https://www.google.com/maps?q=17.31426,78.50254"
+target="_blank">
+Open Map
+</a>
+
+</div>
+  <!-- 9 -->
+
+<div class="place">
+<div class="left">
+<div class="icon">🕌</div>
+
+<div class="info">
+<h3>Barkas Masjid</h3>
+<p>Mosque</p>
+</div>
+
+</div>
+
+<a class="open-btn"
+href="https://www.google.com/maps?q=17.30634,78.49071"
+target="_blank">
+Open Map
+</a>
+
+</div>
+
+<!-- 10 -->
+
+<div class="place">
+<div class="left">
+<div class="icon">🏫</div>
+
+<div class="info">
+<h3>Al-Falah School</h3>
+<p>School</p>
+</div>
+
+</div>
+
+<a class="open-btn"
+href="https://www.google.com/maps?q=17.39770,78.39123"
+target="_blank">
+Open Map
+</a>
+
+</div>
+
+<!-- 11 -->
+
+<div class="place">
+<div class="left">
+<div class="icon">🎓</div>
+
+<div class="info">
+<h3>MS Junior College Bandlaguda</h3>
+<p>College</p>
+</div>
+
+</div>
+
+<a class="open-btn"
+href="https://www.google.com/maps?q=17.36072,78.40055"
+target="_blank">
+Open Map
+</a>
+
+</div>
+
+<!-- 12 -->
+
+<div class="place">
+<div class="left">
+<div class="icon">🌳</div>
+
+<div class="info">
+<h3>Bandlaguda Park</h3>
+<p>Park</p>
+</div>
+
+</div>
+
+<a class="open-btn"
+href="https://www.google.com/maps?q=17.35789,78.39622"
+target="_blank">
+Open Map
+</a>
+
+</div>
+
+<!-- 13 -->
+
+<div class="place">
+<div class="left">
+<div class="icon">🏛️</div>
+
+<div class="info">
+<h3>A1 Function Hall</h3>
+<p>Function Hall</p>
+</div>
+
+</div>
+
+<a class="open-btn"
+href="https://www.google.com/maps?q=17.34196,78.44968"
+target="_blank">
+Open Map
+</a>
+
+</div>
+
+<!-- 14 -->
+
+<div class="place">
+<div class="left">
+<div class="icon">🛍️</div>
+
+<div class="info">
+<h3>Bandlaguda Market</h3>
+<p>Market</p>
+</div>
+
+</div>
+
+<a class="open-btn"
+href="https://www.google.com/maps?q=17.36157,78.38753"
+target="_blank">
+Open Map
+</a>
+
+</div>
+
+<!-- 15 -->
+
+<div class="place">
+<div class="left">
+<div class="icon">⛽</div>
+
+<div class="info">
+<h3>Indian Oil Petrol Bunk</h3>
+<p>Petrol Pump</p>
+</div>
+
+</div>
+
+<a class="open-btn"
+href="https://www.google.com/maps?q=17.36167,78.38947"
+target="_blank">
+Open Map
+</a>
+
+</div>
+
+<!-- 16 -->
+
+<div class="place">
+<div class="left">
+<div class="icon">🏥</div>
+
+<div class="info">
+<h3>Galaxy Hospital</h3>
+<p>Hospital</p>
+</div>
+
+</div>
+
+<a class="open-btn"
+href="https://www.google.com/maps?q=17.34790,78.54779"
+target="_blank">
+Open Map
+</a>
+
+</div>
+  <!-- 17 -->
+
+<div class="place">
+<div class="left">
+<div class="icon">🏥</div>
+
+<div class="info">
+<h3>Galaxy Hospital</h3>
+<p>Hospital</p>
+</div>
+
+</div>
+
+<a class="open-btn"
+href="https://www.google.com/maps?q=17.34790,78.54779"
+target="_blank">
+Open Map
+</a>
+
+</div>
+
+<!-- 18 -->
+
+<div class="place">
+<div class="left">
+<div class="icon">📍</div>
+
+<div class="info">
+<h3>Barkas Colony</h3>
+<p>Area</p>
+</div>
+
+</div>
+
+<a class="open-btn"
+href="https://www.google.com/maps?q=17.31393,78.47784"
+target="_blank">
+Open Map
+</a>
+
+</div>
+
+<!-- 19 -->
+
+<div class="place">
+<div class="left">
+<div class="icon">🚉</div>
+
+<div class="info">
+<h3>Falaknuma Railway Station</h3>
+<p>Railway Station</p>
+</div>
+
+</div>
+
+<a class="open-btn"
+href="https://www.google.com/maps?q=17.33220,78.47425"
+target="_blank">
+Open Map
+</a>
+
+</div>
+
+<!-- 20 -->
+
+<div class="place">
+<div class="left">
+<div class="icon">🛣️</div>
+
+<div class="info">
+<h3>Falaknuma Palace Road</h3>
+<p>Landmark Road</p>
+</div>
+
+</div>
+
+<a class="open-btn"
+href="https://www.google.com/maps?q=17.33098,78.46749"
+target="_blank">
+Open Map
+</a>
+
+</div>
+
+<!-- 21 -->
+
+<div class="place">
+<div class="left">
+<div class="icon">📍</div>
+
+<div class="info">
+<h3>Riyasat Nagar</h3>
+<p>Area</p>
+</div>
+
+</div>
+
+<a class="open-btn"
+href="https://www.google.com/maps?q=17.34192,78.49863"
+target="_blank">
+Open Map
+</a>
+
+</div>
+
+<!-- 22 -->
+
+<div class="place">
+<div class="left">
+<div class="icon">🚰</div>
+
+<div class="info">
+<h3>Bandlaguda Water Tank</h3>
+<p>Utility</p>
+</div>
+
+</div>
+
+<a class="open-btn"
+href="https://www.google.com/maps?q=17.32067,78.46669"
+target="_blank">
+Open Map
+</a>
+
+</div>
+
+<!-- 23 -->
+
+<div class="place">
+<div class="left">
+<div class="icon">🏫</div>
+
+<div class="info">
+<h3>Royal Grammar High School</h3>
+<p>School</p>
+</div>
+
+</div>
+
+<a class="open-btn"
+href="https://www.google.com/maps?q=17.31500,78.48005"
+target="_blank">
+Open Map
+</a>
+
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Hyderabad District - Bandlaguda Mandal</p>
+<p>Developed using OU & OTBI Project Template</p>
+</footer>
+
+<script>
+
+function searchPlaces() {
+
+let input = document.getElementById("search").value.toLowerCase();
+
+let places = document.getElementsByClassName("place");
+
+for (let i = 0; i < places.length; i++) {
+
+let text = places[i].innerText.toLowerCase();
+
+if (text.indexOf(input) > -1) {
+places[i].style.display = "flex";
+} else {
+places[i].style.display = "none";
+}
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
+```
